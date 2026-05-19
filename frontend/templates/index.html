@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Neural Compiler</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ------------------------------------ -->
+    <!-- HEADER -->
+    <!-- ------------------------------------ -->
+
+    <div class="header">
+
+        <h1>NEURAL COMPILER</h1>
+
+        <p>
+            Self-Optimizing Assembly Ecosystem
+        </p>
+
+    </div>
+
+    <!-- ------------------------------------ -->
+    <!-- STATS -->
+    <!-- ------------------------------------ -->
+
+    <div class="stats-panel">
+
+        <div class="card">
+            <h2>Generation</h2>
+            <span id="generation">0</span>
+        </div>
+
+        <div class="card">
+            <h2>Fitness</h2>
+            <span id="fitness">0</span>
+        </div>
+
+        <div class="card">
+            <h2>Execution</h2>
+            <span id="exec-time">0</span>
+        </div>
+
+    </div>
+
+    <!-- ------------------------------------ -->
+    <!-- REGISTERS -->
+    <!-- ------------------------------------ -->
+
+    <div class="registers">
+
+        <div class="reg">
+            A
+            <span id="regA">0</span>
+        </div>
+
+        <div class="reg">
+            B
+            <span id="regB">0</span>
+        </div>
+
+        <div class="reg">
+            C
+            <span id="regC">0</span>
+        </div>
+
+        <div class="reg">
+            D
+            <span id="regD">0</span>
+        </div>
+
+    </div>
+
+    <!-- ------------------------------------ -->
+    <!-- RAM GRID -->
+    <!-- ------------------------------------ -->
+
+    <div id="ram-grid"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+
+</html>

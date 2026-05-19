@@ -1,0 +1,9 @@
+flask
+flask-socketio
+groq
+numpy
+matplotlib
+networkx
+rich
+eventlet
+numba
